@@ -1,0 +1,400 @@
+{
+ "updated": "2026-12-17T05:56:10+00:00",
+ "site_checked": "2026-12-17",
+ "note": "No SerpApi key yet",
+ "samagams": [
+  {
+   "city": "Marysville, WA",
+   "first": "2026-12-19",
+   "last": "2026-12-20",
+   "airports": [
+    "SEA"
+   ],
+   "car": true,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "city": "Dodra, Punjab",
+   "first": "2026-12-20",
+   "last": "2026-12-30",
+   "airports": [
+    "DEL"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    12
+   ]
+  },
+  {
+   "city": "Mexico City, MX",
+   "first": "2027-01-15",
+   "last": "2027-01-18",
+   "airports": [
+    "MEX"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Melbourne, AU",
+   "first": "2027-01-22",
+   "last": "2027-01-26",
+   "airports": [
+    "MEL"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Albuquerque, NM",
+   "first": "2027-01-29",
+   "last": "2027-01-31",
+   "airports": [
+    "ABQ"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Dallas, TX",
+   "first": "2027-02-12",
+   "last": "2027-02-15",
+   "airports": [
+    "DAL",
+    "DFW"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Fort Lauderdale, FL",
+   "first": "2027-02-26",
+   "last": "2027-02-28",
+   "airports": [
+    "FLL",
+    "MIA"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Sacramento, CA",
+   "first": "2027-03-12",
+   "last": "2027-03-14",
+   "airports": [
+    "SMF"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Dodra, Punjab",
+   "first": "2027-03-27",
+   "last": "2027-04-03",
+   "airports": [
+    "DEL"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    12
+   ]
+  },
+  {
+   "city": "Porterville, CA",
+   "first": "2027-04-09",
+   "last": "2027-04-11",
+   "airports": [
+    "LAX",
+    "FAT",
+    "BFL"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Southington, CT",
+   "first": "2027-04-09",
+   "last": "2027-04-11",
+   "airports": [
+    "BDL"
+   ],
+   "car": false,
+   "skip": true,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "city": "Detroit, MI",
+   "first": "2027-04-23",
+   "last": "2027-04-25",
+   "airports": [
+    "DTW"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Saskatoon, SK",
+   "first": "2027-04-23",
+   "last": "2027-04-25",
+   "airports": [
+    "YXE"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Los Angeles, CA",
+   "first": "2027-05-07",
+   "last": "2027-05-09",
+   "airports": [
+    "LAX",
+    "SNA",
+    "ONT"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Winnipeg, MB",
+   "first": "2027-05-21",
+   "last": "2027-05-24",
+   "airports": [
+    "YWG"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Haymarket, VA",
+   "first": "2027-05-28",
+   "last": "2027-05-31",
+   "airports": [
+    "IAD",
+    "DCA"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Doraha, Punjab",
+   "first": "2027-05-29",
+   "last": "2027-06-05",
+   "airports": [
+    "DEL"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    12
+   ]
+  },
+  {
+   "city": "Boston, MA",
+   "first": "2027-06-11",
+   "last": "2027-06-13",
+   "airports": [
+    "BOS"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Ventura, CA",
+   "first": "2027-06-18",
+   "last": "2027-06-20",
+   "airports": [
+    "BUR",
+    "LAX"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Montreal, QC",
+   "first": "2027-06-24",
+   "last": "2027-06-27",
+   "airports": [
+    "YUL"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Vancouver, BC",
+   "first": "2027-07-01",
+   "last": "2027-07-04",
+   "airports": [
+    "YVR"
+   ],
+   "car": true,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "city": "Carteret, NJ",
+   "first": "2027-07-02",
+   "last": "2027-07-05",
+   "airports": [
+    "EWR"
+   ],
+   "car": false,
+   "skip": true,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "city": "Sydney, AU",
+   "first": "2027-07-07",
+   "last": "2027-07-11",
+   "airports": [
+    "SYD"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  },
+  {
+   "city": "Houston, TX",
+   "first": "2027-07-16",
+   "last": "2027-07-18",
+   "airports": [
+    "IAH",
+    "HOU"
+   ],
+   "car": false,
+   "skip": false,
+   "low": null,
+   "best": null,
+   "pairs": [
+    0,
+    4
+   ]
+  }
+ ]
+}
