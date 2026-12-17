@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T05:56:10+00:00",
+ "updated": "2026-12-17T06:15:20+00:00",
  "site_checked": "2026-12-17",
- "note": "No SerpApi key yet",
+ "note": null,
  "samagams": [
   {
    "city": "Marysville, WA",
@@ -44,10 +44,34 @@
    ],
    "car": false,
    "skip": false,
-   "low": null,
-   "best": null,
+   "low": {
+    "price": 612,
+    "stops": 1,
+    "airline": "Delta + Aeromexico",
+    "from": "SEA",
+    "to": "MEX",
+    "leaves": "2027-01-14 07:10",
+    "arrives": "2027-01-14 17:25",
+    "leave": "2027-01-14",
+    "back": "2027-01-18",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE0agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMThqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
+   "best": {
+    "price": 612,
+    "stops": 1,
+    "airline": "Delta + Aeromexico",
+    "from": "SEA",
+    "to": "MEX",
+    "leaves": "2027-01-14 07:10",
+    "arrives": "2027-01-14 17:25",
+    "leave": "2027-01-14",
+    "back": "2027-01-18",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE0agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMThqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
    "pairs": [
-    0,
+    4,
     4
    ]
   },
@@ -60,10 +84,34 @@
    ],
    "car": false,
    "skip": false,
-   "low": null,
-   "best": null,
+   "low": {
+    "price": 1497,
+    "stops": 1,
+    "airline": "United",
+    "from": "SEA",
+    "to": "MEL",
+    "leaves": "2027-01-19 17:30",
+    "arrives": "2027-01-21 09:30",
+    "leave": "2027-01-19",
+    "back": "2027-01-26",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE5agcIARIDU0VBcgcIARIDTUVMGh4SCjIwMjctMDEtMjZqBwgBEgNNRUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
+   "best": {
+    "price": 1497,
+    "stops": 1,
+    "airline": "United",
+    "from": "SEA",
+    "to": "MEL",
+    "leaves": "2027-01-19 17:30",
+    "arrives": "2027-01-21 09:30",
+    "leave": "2027-01-19",
+    "back": "2027-01-26",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE5agcIARIDU0VBcgcIARIDTUVMGh4SCjIwMjctMDEtMjZqBwgBEgNNRUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
    "pairs": [
-    0,
+    4,
     4
    ]
   },
@@ -76,10 +124,34 @@
    ],
    "car": false,
    "skip": false,
-   "low": null,
-   "best": null,
+   "low": {
+    "price": 231,
+    "stops": 1,
+    "airline": "Southwest",
+    "from": "SEA",
+    "to": "ABQ",
+    "leaves": "2027-01-28 05:00",
+    "arrives": "2027-01-28 10:50",
+    "leave": "2027-01-28",
+    "back": "2027-02-01",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTI4agcIARIDU0VBcgcIARIDQUJRGh4SCjIwMjctMDItMDFqBwgBEgNBQlFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
+   "best": {
+    "price": 257,
+    "stops": 0,
+    "airline": "Alaska",
+    "from": "SEA",
+    "to": "ABQ",
+    "leaves": "2027-01-29 11:38",
+    "arrives": "2027-01-29 15:37",
+    "leave": "2027-01-29",
+    "back": "2027-01-31",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDU0VBcgcIARIDQUJRGh4SCjIwMjctMDEtMzFqBwgBEgNBQlFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
    "pairs": [
-    0,
+    4,
     4
    ]
   },
@@ -93,10 +165,34 @@
    ],
    "car": false,
    "skip": false,
-   "low": null,
-   "best": null,
+   "low": {
+    "price": 228,
+    "stops": 1,
+    "airline": "Frontier",
+    "from": "SEA",
+    "to": "DFW",
+    "leaves": "2027-02-12 12:54",
+    "arrives": "2027-02-12 20:36",
+    "leave": "2027-02-12",
+    "back": "2027-02-16",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTEyagcIARIDU0VBcgcIARIDREFMcgcIARIDREZXGicSCjIwMjctMDItMTZqBwgBEgNEQUxqBwgBEgNERldyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
+   "best": {
+    "price": 245,
+    "stops": 0,
+    "airline": "Delta",
+    "from": "SEA",
+    "to": "DFW",
+    "leaves": "2027-02-11 17:59",
+    "arrives": "2027-02-11 23:53",
+    "leave": "2027-02-11",
+    "back": "2027-02-16",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTExagcIARIDU0VBcgcIARIDREFMcgcIARIDREZXGicSCjIwMjctMDItMTZqBwgBEgNEQUxqBwgBEgNERldyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
    "pairs": [
-    0,
+    4,
     4
    ]
   },
@@ -110,10 +206,34 @@
    ],
    "car": false,
    "skip": false,
-   "low": null,
-   "best": null,
+   "low": {
+    "price": 263,
+    "stops": 1,
+    "airline": "American",
+    "from": "SEA",
+    "to": "FLL",
+    "leaves": "2027-02-25 05:00",
+    "arrives": "2027-02-25 16:30",
+    "leave": "2027-02-25",
+    "back": "2027-03-01",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTI1agcIARIDU0VBcgcIARIDRkxMcgcIARIDTUlBGicSCjIwMjctMDMtMDFqBwgBEgNGTExqBwgBEgNNSUFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
+   "best": {
+    "price": 263,
+    "stops": 1,
+    "airline": "American",
+    "from": "SEA",
+    "to": "FLL",
+    "leaves": "2027-02-25 05:00",
+    "arrives": "2027-02-25 16:30",
+    "leave": "2027-02-25",
+    "back": "2027-03-01",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTI1agcIARIDU0VBcgcIARIDRkxMcgcIARIDTUlBGicSCjIwMjctMDMtMDFqBwgBEgNGTExqBwgBEgNNSUFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
    "pairs": [
-    0,
+    4,
     4
    ]
   },
@@ -126,10 +246,34 @@
    ],
    "car": false,
    "skip": false,
-   "low": null,
-   "best": null,
+   "low": {
+    "price": 271,
+    "stops": 0,
+    "airline": "Southwest",
+    "from": "SEA",
+    "to": "SMF",
+    "leaves": "2027-03-11 05:15",
+    "arrives": "2027-03-11 07:05",
+    "leave": "2027-03-11",
+    "back": "2027-03-15",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTExagcIARIDU0VBcgcIARIDU01GGh4SCjIwMjctMDMtMTVqBwgBEgNTTUZyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
+   "best": {
+    "price": 271,
+    "stops": 0,
+    "airline": "Southwest",
+    "from": "SEA",
+    "to": "SMF",
+    "leaves": "2027-03-11 05:15",
+    "arrives": "2027-03-11 07:05",
+    "leave": "2027-03-11",
+    "back": "2027-03-15",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTExagcIARIDU0VBcgcIARIDU01GGh4SCjIwMjctMDMtMTVqBwgBEgNTTUZyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
    "pairs": [
-    0,
+    4,
     4
    ]
   },
@@ -142,10 +286,34 @@
    ],
    "car": false,
    "skip": false,
-   "low": null,
-   "best": null,
+   "low": {
+    "price": 979,
+    "stops": 1,
+    "airline": "EVA Air",
+    "from": "SEA",
+    "to": "DEL",
+    "leaves": "2027-03-25 01:10",
+    "arrives": "2027-03-26 15:35",
+    "leave": "2027-03-25",
+    "back": "2027-04-04",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTI1agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDQtMDRqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
+   "best": {
+    "price": 979,
+    "stops": 1,
+    "airline": "EVA Air",
+    "from": "SEA",
+    "to": "DEL",
+    "leaves": "2027-03-25 01:10",
+    "arrives": "2027-03-26 15:35",
+    "leave": "2027-03-25",
+    "back": "2027-04-04",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTI1agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDQtMDRqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
    "pairs": [
-    0,
+    12,
     12
    ]
   },
@@ -160,10 +328,34 @@
    ],
    "car": false,
    "skip": false,
-   "low": null,
-   "best": null,
+   "low": {
+    "price": 112,
+    "stops": 0,
+    "airline": "Frontier",
+    "from": "SEA",
+    "to": "LAX",
+    "leaves": "2027-04-08 10:18",
+    "arrives": "2027-04-08 13:10",
+    "leave": "2027-04-08",
+    "back": "2027-04-12",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA0LTA4agcIARIDU0VBcgcIARIDTEFYcgcIARIDRkFUcgcIARIDQkZMGjASCjIwMjctMDQtMTJqBwgBEgNMQVhqBwgBEgNGQVRqBwgBEgNCRkxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
+   "best": {
+    "price": 112,
+    "stops": 0,
+    "airline": "Frontier",
+    "from": "SEA",
+    "to": "LAX",
+    "leaves": "2027-04-08 10:18",
+    "arrives": "2027-04-08 13:10",
+    "leave": "2027-04-08",
+    "back": "2027-04-12",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA0LTA4agcIARIDU0VBcgcIARIDTEFYcgcIARIDRkFUcgcIARIDQkZMGjASCjIwMjctMDQtMTJqBwgBEgNMQVhqBwgBEgNGQVRqBwgBEgNCRkxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
    "pairs": [
-    0,
+    4,
     4
    ]
   },
@@ -192,10 +384,34 @@
    ],
    "car": false,
    "skip": false,
-   "low": null,
-   "best": null,
+   "low": {
+    "price": 343,
+    "stops": 1,
+    "airline": "Frontier",
+    "from": "SEA",
+    "to": "DTW",
+    "leaves": "2027-04-23 18:39",
+    "arrives": "2027-04-24 15:49",
+    "leave": "2027-04-23",
+    "back": "2027-04-25",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA0LTIzagcIARIDU0VBcgcIARIDRFRXGh4SCjIwMjctMDQtMjVqBwgBEgNEVFdyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
+   "best": {
+    "price": 417,
+    "stops": 0,
+    "airline": "Alaska",
+    "from": "SEA",
+    "to": "DTW",
+    "leaves": "2027-04-22 10:05",
+    "arrives": "2027-04-22 17:35",
+    "leave": "2027-04-22",
+    "back": "2027-04-25",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA0LTIyagcIARIDU0VBcgcIARIDRFRXGh4SCjIwMjctMDQtMjVqBwgBEgNEVFdyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
    "pairs": [
-    0,
+    4,
     4
    ]
   },
@@ -208,10 +424,34 @@
    ],
    "car": false,
    "skip": false,
-   "low": null,
-   "best": null,
+   "low": {
+    "price": 310,
+    "stops": 0,
+    "airline": "Air Canada",
+    "from": "YVR",
+    "to": "YXE",
+    "leaves": "2027-04-22 07:50",
+    "arrives": "2027-04-22 11:01",
+    "leave": "2027-04-22",
+    "back": "2027-04-25",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA0LTIyagcIARIDWVZSagcIARIDWVhYcgcIARIDWVhFGicSCjIwMjctMDQtMjVqBwgBEgNZWEVyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg"
+   },
+   "best": {
+    "price": 310,
+    "stops": 0,
+    "airline": "Air Canada",
+    "from": "YVR",
+    "to": "YXE",
+    "leaves": "2027-04-22 07:50",
+    "arrives": "2027-04-22 11:01",
+    "leave": "2027-04-22",
+    "back": "2027-04-25",
+    "checked": "2026-12-17",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA0LTIyagcIARIDWVZSagcIARIDWVhYcgcIARIDWVhFGicSCjIwMjctMDQtMjVqBwgBEgNZWEVyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg"
+   },
    "pairs": [
-    0,
+    1,
     4
    ]
   },
