@@ -1626,5 +1626,17 @@
    "leaves": "2027-07-15 22:19",
    "arrives": "2027-07-16 11:06"
   }
+ },
+ "SEA|IAH,HOU|2027-07-16|2027-07-18": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA3LTE2agcIARIDU0VBcgcIARIDSUFIcgcIARIDSE9VGicSCjIwMjctMDctMThqBwgBEgNJQUhqBwgBEgNIT1VyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "SEA|IAH,HOU|2027-07-16|2027-07-19": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA3LTE2agcIARIDU0VBcgcIARIDSUFIcgcIARIDSE9VGicSCjIwMjctMDctMTlqBwgBEgNJQUhqBwgBEgNIT1VyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
  }
 }
