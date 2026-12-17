@@ -48,7 +48,7 @@ def trips(samagams, today):
 
 
 def due(ahead, seen, today):
-    """All searches worth doing, the most overdue first. Near trips are checked more often."""
+    """All searches worth doing, each with the samagam's first day, the most overdue first. Near trips are checked more often."""
     todo = []
     for s in ahead:
         away = (day(s["first"]) - today).days
@@ -60,7 +60,7 @@ def due(ahead, seen, today):
             late = (today - day(old["checked"])).days / every if old else 1000
             if late >= 1 and day(search[2]) > today:
                 todo.append((-late, s["first"], search))
-    return [search for *_, search in sorted(todo)]
+    return [(first, search) for _, first, search in sorted(todo)]
 
 
 def get(path, **params):
@@ -82,7 +82,8 @@ def allowance(account, today, new):
         days = max(1, (day(str(account.get("plan_renewal_date"))[:10]) - today).days)
     except ValueError:
         days = 30
-    return max(0, min(PER_RUN, left, max(new, -(-left // days))))
+    hour = int(account.get("account_rate_limit_per_hour") or 50) - int(account.get("this_hour_searches") or 0) - int(account.get("last_hour_searches") or 0)
+    return max(0, min(PER_RUN, hour, left, max(new, -(-left // days))))
 
 
 def flight(offer):
@@ -94,6 +95,11 @@ def flight(offer):
     }
 
 
+def in_time(offer, first):
+    """Lands on the samagam's first day or before."""
+    return not offer["arrives"] or offer["arrives"][:10] <= first
+
+
 def choose(offers):
     """The lowest fare, and the best one: a nonstop if it costs at most $75 more."""
     offers = sorted((o for o in offers if o), key=lambda o: (o["price"], o["stops"]))
@@ -103,14 +109,14 @@ def choose(offers):
     return low, next((o for o in offers if o["stops"] == 0 and o["price"] <= low["price"] + NONSTOP_WORTH), low)
 
 
-def search(key, spec, today):
+def search(key, first, spec, today):
     origin, to, leave, back = spec
     reply = get("search.json", engine="google_flights", departure_id=origin, arrival_id=to, outbound_date=leave, return_date=back,
                 type=1, sort_by=2, currency="USD", hl="en", gl="us", adults=1, api_key=key)
     offers = [flight(o) for o in reply.get("best_flights", []) + reply.get("other_flights", []) if o.get("price") and o.get("flights")]
     if not offers and "any results" not in reply.get("error", "any results"):
         raise RuntimeError("SerpApi could not finish the search")
-    low, best = choose(offers)
+    low, best = choose([o for o in offers if in_time(o, first)])
     return {"checked": str(today), "url": reply.get("search_metadata", {}).get("google_flights_url"), "low": low, "best": best}
 
 
@@ -118,7 +124,7 @@ def summary(s, seen):
     """One samagam for the widget: its lowest and best fare over all date pairs."""
     row = {k: s[k] for k in ("city", "first", "last", "airports", "car", "skip")}
     pairs = [] if s["car"] or s["skip"] else [(p, seen["|".join(p)]) for p in plan(s) if "|".join(p) in seen]
-    offers = [{**r[kind], "leave": p[2], "back": p[3], "checked": r["checked"], "url": r["url"]} for p, r in pairs for kind in ("low", "best") if r[kind]]
+    offers = [{**r[kind], "leave": p[2], "back": p[3], "checked": r["checked"], "url": r["url"]} for p, r in pairs for kind in ("low", "best") if r[kind] and in_time(r[kind], s["first"])]
     row["low"], row["best"] = choose(offers)
     row["pairs"] = [len(pairs), 0 if s["car"] or s["skip"] else len(plan(s))]
     return row
@@ -137,10 +143,10 @@ def main():
     else:
         try:
             todo = due(ahead, seen, today)
-            new = sum("|".join(t) not in seen for t in todo)
-            for spec in todo[:allowance(get("account.json", api_key=key), today, new)]:
+            new = sum("|".join(spec) not in seen for _, spec in todo)
+            for first, spec in todo[:allowance(get("account.json", api_key=key), today, new)]:
                 used += 1
-                seen["|".join(spec)] = search(key, spec, today)
+                seen["|".join(spec)] = search(key, first, spec, today)
         except RuntimeError as e:
             note = str(e)
     store.write_text(json.dumps(seen, indent=1) + "\n")

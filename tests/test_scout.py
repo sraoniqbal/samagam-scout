@@ -89,7 +89,7 @@ class Scout(unittest.TestCase):
     def test_due(self):
         todo = fares.due(self.ahead, {}, TODAY)
         self.assertEqual(len(todo), 24)
-        fresh = {"|".join(t): {"checked": str(TODAY)} for t in todo}
+        fresh = {"|".join(t): {"checked": str(TODAY)} for _, t in todo}
         self.assertEqual(fares.due(self.ahead, fresh, TODAY), [])
 
     def test_allowance(self):
@@ -98,6 +98,14 @@ class Scout(unittest.TestCase):
         self.assertEqual(fares.allowance(left(160), TODAY, 0), 5)
         self.assertEqual(fares.allowance(left(10), TODAY, 50), 0)
         self.assertEqual(fares.allowance({"total_searches_left": 250, "plan_renewal_date": None}, TODAY, 0), 8)
+
+        used = {"total_searches_left": 205, "plan_renewal_date": "2026-12-31", "last_hour_searches": 45}
+        self.assertEqual(fares.allowance(used, TODAY, 47), 5)
+
+    def test_late_flight(self):
+        flight = fares.flight(offer(343, "A"))  # lands on April 8
+        self.assertTrue(fares.in_time(flight, "2027-04-08"))
+        self.assertFalse(fares.in_time(flight, "2027-04-07"))
 
     def test_choice(self):
         pick = lambda *o: [x["price"] for x in fares.choose([fares.flight(a) for a in o])]
