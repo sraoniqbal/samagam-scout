@@ -908,5 +908,723 @@
    "leaves": "2027-04-22 07:50",
    "arrives": "2027-04-22 11:01"
   }
+ },
+ "YVR,YXX|YXE|2027-04-22|2027-04-26": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA0LTIyagcIARIDWVZSagcIARIDWVhYcgcIARIDWVhFGicSCjIwMjctMDQtMjZqBwgBEgNZWEVyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "YVR,YXX|YXE|2027-04-23|2027-04-25": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA0LTIzagcIARIDWVZSagcIARIDWVhYcgcIARIDWVhFGicSCjIwMjctMDQtMjVqBwgBEgNZWEVyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 310,
+   "stops": 0,
+   "airline": "Air Canada",
+   "from": "YVR",
+   "to": "YXE",
+   "leaves": "2027-04-23 07:50",
+   "arrives": "2027-04-23 11:01"
+  },
+  "best": {
+   "price": 310,
+   "stops": 0,
+   "airline": "Air Canada",
+   "from": "YVR",
+   "to": "YXE",
+   "leaves": "2027-04-23 07:50",
+   "arrives": "2027-04-23 11:01"
+  }
+ },
+ "YVR,YXX|YXE|2027-04-23|2027-04-26": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA0LTIzagcIARIDWVZSagcIARIDWVhYcgcIARIDWVhFGicSCjIwMjctMDQtMjZqBwgBEgNZWEVyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 310,
+   "stops": 0,
+   "airline": "Air Canada",
+   "from": "YVR",
+   "to": "YXE",
+   "leaves": "2027-04-23 07:50",
+   "arrives": "2027-04-23 11:01"
+  },
+  "best": {
+   "price": 310,
+   "stops": 0,
+   "airline": "Air Canada",
+   "from": "YVR",
+   "to": "YXE",
+   "leaves": "2027-04-23 07:50",
+   "arrives": "2027-04-23 11:01"
+  }
+ },
+ "SEA|LAX,SNA,ONT|2027-05-06|2027-05-09": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA1LTA2agcIARIDU0VBcgcIARIDTEFYcgcIARIDU05BcgcIARIDT05UGjASCjIwMjctMDUtMDlqBwgBEgNMQVhqBwgBEgNTTkFqBwgBEgNPTlRyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "SEA|LAX,SNA,ONT|2027-05-06|2027-05-10": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA1LTA2agcIARIDU0VBcgcIARIDTEFYcgcIARIDU05BcgcIARIDT05UGjASCjIwMjctMDUtMTBqBwgBEgNMQVhqBwgBEgNTTkFqBwgBEgNPTlRyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "SEA|LAX,SNA,ONT|2027-05-07|2027-05-09": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA1LTA3agcIARIDU0VBcgcIARIDTEFYcgcIARIDU05BcgcIARIDT05UGjASCjIwMjctMDUtMDlqBwgBEgNMQVhqBwgBEgNTTkFqBwgBEgNPTlRyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 173,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-05-07 10:18",
+   "arrives": "2027-05-07 13:10"
+  },
+  "best": {
+   "price": 173,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-05-07 10:18",
+   "arrives": "2027-05-07 13:10"
+  }
+ },
+ "SEA|LAX,SNA,ONT|2027-05-07|2027-05-10": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA1LTA3agcIARIDU0VBcgcIARIDTEFYcgcIARIDU05BcgcIARIDT05UGjASCjIwMjctMDUtMTBqBwgBEgNMQVhqBwgBEgNTTkFqBwgBEgNPTlRyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "YVR,YXX|YWG|2027-05-20|2027-05-24": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTIwagcIARIDWVZSagcIARIDWVhYcgcIARIDWVdHGicSCjIwMjctMDUtMjRqBwgBEgNZV0dyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "YVR,YXX|YWG|2027-05-20|2027-05-25": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTIwagcIARIDWVZSagcIARIDWVhYcgcIARIDWVdHGicSCjIwMjctMDUtMjVqBwgBEgNZV0dyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 336,
+   "stops": 0,
+   "airline": "Air Canada",
+   "from": "YVR",
+   "to": "YWG",
+   "leaves": "2027-05-20 08:10",
+   "arrives": "2027-05-20 12:59"
+  },
+  "best": {
+   "price": 336,
+   "stops": 0,
+   "airline": "Air Canada",
+   "from": "YVR",
+   "to": "YWG",
+   "leaves": "2027-05-20 08:10",
+   "arrives": "2027-05-20 12:59"
+  }
+ },
+ "YVR,YXX|YWG|2027-05-21|2027-05-24": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTIxagcIARIDWVZSagcIARIDWVhYcgcIARIDWVdHGicSCjIwMjctMDUtMjRqBwgBEgNZV0dyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "YVR,YXX|YWG|2027-05-21|2027-05-25": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTIxagcIARIDWVZSagcIARIDWVhYcgcIARIDWVdHGicSCjIwMjctMDUtMjVqBwgBEgNZV0dyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "SEA|IAD,DCA|2027-05-27|2027-05-31": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTI3agcIARIDU0VBcgcIARIDSUFEcgcIARIDRENBGicSCjIwMjctMDUtMzFqBwgBEgNJQURqBwgBEgNEQ0FyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 505,
+   "stops": 1,
+   "airline": "Sun Country Airlines",
+   "from": "SEA",
+   "to": "IAD",
+   "leaves": "2027-05-27 23:59",
+   "arrives": "2027-05-28 11:50"
+  },
+  "best": {
+   "price": 547,
+   "stops": 0,
+   "airline": "United",
+   "from": "SEA",
+   "to": "IAD",
+   "leaves": "2027-05-27 08:00",
+   "arrives": "2027-05-27 15:53"
+  }
+ },
+ "SEA|IAD,DCA|2027-05-27|2027-06-01": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTI3agcIARIDU0VBcgcIARIDSUFEcgcIARIDRENBGicSCjIwMjctMDYtMDFqBwgBEgNJQURqBwgBEgNEQ0FyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 497,
+   "stops": 0,
+   "airline": "Alaska",
+   "from": "SEA",
+   "to": "IAD",
+   "leaves": "2027-05-27 10:10",
+   "arrives": "2027-05-27 18:25"
+  },
+  "best": {
+   "price": 497,
+   "stops": 0,
+   "airline": "Alaska",
+   "from": "SEA",
+   "to": "IAD",
+   "leaves": "2027-05-27 10:10",
+   "arrives": "2027-05-27 18:25"
+  }
+ },
+ "SEA|IAD,DCA|2027-05-28|2027-05-31": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTI4agcIARIDU0VBcgcIARIDSUFEcgcIARIDRENBGicSCjIwMjctMDUtMzFqBwgBEgNJQURqBwgBEgNEQ0FyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 547,
+   "stops": 0,
+   "airline": "United",
+   "from": "SEA",
+   "to": "IAD",
+   "leaves": "2027-05-28 08:00",
+   "arrives": "2027-05-28 15:53"
+  },
+  "best": {
+   "price": 547,
+   "stops": 0,
+   "airline": "United",
+   "from": "SEA",
+   "to": "IAD",
+   "leaves": "2027-05-28 08:00",
+   "arrives": "2027-05-28 15:53"
+  }
+ },
+ "SEA|IAD,DCA|2027-05-28|2027-06-01": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTI4agcIARIDU0VBcgcIARIDSUFEcgcIARIDRENBGicSCjIwMjctMDYtMDFqBwgBEgNJQURqBwgBEgNEQ0FyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "SEA|DEL|2027-05-26|2027-06-05": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTI2agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDYtMDVqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 1173,
+   "stops": 1,
+   "airline": "Emirates",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-26 17:15",
+   "arrives": "2027-05-28 02:25"
+  },
+  "best": {
+   "price": 1173,
+   "stops": 1,
+   "airline": "Emirates",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-26 17:15",
+   "arrives": "2027-05-28 02:25"
+  }
+ },
+ "SEA|DEL|2027-05-26|2027-06-06": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTI2agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDYtMDZqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 1173,
+   "stops": 1,
+   "airline": "Emirates",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-26 17:15",
+   "arrives": "2027-05-28 02:25"
+  },
+  "best": {
+   "price": 1173,
+   "stops": 1,
+   "airline": "Emirates",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-26 17:15",
+   "arrives": "2027-05-28 02:25"
+  }
+ },
+ "SEA|DEL|2027-05-26|2027-06-07": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTI2agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDYtMDdqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "SEA|DEL|2027-05-26|2027-06-08": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTI2agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDYtMDhqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 1123,
+   "stops": 1,
+   "airline": "Emirates",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-26 17:15",
+   "arrives": "2027-05-28 02:25"
+  },
+  "best": {
+   "price": 1123,
+   "stops": 1,
+   "airline": "Emirates",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-26 17:15",
+   "arrives": "2027-05-28 02:25"
+  }
+ },
+ "SEA|DEL|2027-05-27|2027-06-05": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTI3agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDYtMDVqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "SEA|DEL|2027-05-27|2027-06-06": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTI3agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDYtMDZqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 1188,
+   "stops": 1,
+   "airline": "EVA Air",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-27 01:30",
+   "arrives": "2027-05-28 15:10"
+  },
+  "best": {
+   "price": 1188,
+   "stops": 1,
+   "airline": "EVA Air",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-27 01:30",
+   "arrives": "2027-05-28 15:10"
+  }
+ },
+ "SEA|DEL|2027-05-27|2027-06-07": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTI3agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDYtMDdqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 1173,
+   "stops": 1,
+   "airline": "Emirates",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-27 17:15",
+   "arrives": "2027-05-29 02:25"
+  },
+  "best": {
+   "price": 1173,
+   "stops": 1,
+   "airline": "Emirates",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-27 17:15",
+   "arrives": "2027-05-29 02:25"
+  }
+ },
+ "SEA|DEL|2027-05-27|2027-06-08": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTI3agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDYtMDhqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 1166,
+   "stops": 1,
+   "airline": "Virgin Atlantic",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-27 15:00",
+   "arrives": "2027-05-28 23:35"
+  },
+  "best": {
+   "price": 1166,
+   "stops": 1,
+   "airline": "Virgin Atlantic",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-27 15:00",
+   "arrives": "2027-05-28 23:35"
+  }
+ },
+ "SEA|DEL|2027-05-28|2027-06-05": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTI4agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDYtMDVqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 1196,
+   "stops": 1,
+   "airline": "Virgin Atlantic",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-28 15:00",
+   "arrives": "2027-05-29 23:35"
+  },
+  "best": {
+   "price": 1196,
+   "stops": 1,
+   "airline": "Virgin Atlantic",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-28 15:00",
+   "arrives": "2027-05-29 23:35"
+  }
+ },
+ "SEA|DEL|2027-05-28|2027-06-06": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTI4agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDYtMDZqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "SEA|DEL|2027-05-28|2027-06-07": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTI4agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDYtMDdqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 1195,
+   "stops": 1,
+   "airline": "Virgin Atlantic",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-28 15:00",
+   "arrives": "2027-05-29 23:35"
+  },
+  "best": {
+   "price": 1195,
+   "stops": 1,
+   "airline": "Virgin Atlantic",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-28 15:00",
+   "arrives": "2027-05-29 23:35"
+  }
+ },
+ "SEA|DEL|2027-05-28|2027-06-08": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTI4agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDYtMDhqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 1166,
+   "stops": 1,
+   "airline": "Virgin Atlantic",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-28 15:00",
+   "arrives": "2027-05-29 23:35"
+  },
+  "best": {
+   "price": 1166,
+   "stops": 1,
+   "airline": "Virgin Atlantic",
+   "from": "SEA",
+   "to": "DEL",
+   "leaves": "2027-05-28 15:00",
+   "arrives": "2027-05-29 23:35"
+  }
+ },
+ "SEA|BOS|2027-06-10|2027-06-13": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA2LTEwagcIARIDU0VBcgcIARIDQk9TGh4SCjIwMjctMDYtMTNqBwgBEgNCT1NyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 487,
+   "stops": 0,
+   "airline": "Alaska",
+   "from": "SEA",
+   "to": "BOS",
+   "leaves": "2027-06-10 06:00",
+   "arrives": "2027-06-10 14:25"
+  },
+  "best": {
+   "price": 487,
+   "stops": 0,
+   "airline": "Alaska",
+   "from": "SEA",
+   "to": "BOS",
+   "leaves": "2027-06-10 06:00",
+   "arrives": "2027-06-10 14:25"
+  }
+ },
+ "SEA|BOS|2027-06-10|2027-06-14": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA2LTEwagcIARIDU0VBcgcIARIDQk9TGh4SCjIwMjctMDYtMTRqBwgBEgNCT1NyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 487,
+   "stops": 0,
+   "airline": "Alaska",
+   "from": "SEA",
+   "to": "BOS",
+   "leaves": "2027-06-10 06:00",
+   "arrives": "2027-06-10 14:25"
+  },
+  "best": {
+   "price": 487,
+   "stops": 0,
+   "airline": "Alaska",
+   "from": "SEA",
+   "to": "BOS",
+   "leaves": "2027-06-10 06:00",
+   "arrives": "2027-06-10 14:25"
+  }
+ },
+ "SEA|BOS|2027-06-11|2027-06-13": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA2LTExagcIARIDU0VBcgcIARIDQk9TGh4SCjIwMjctMDYtMTNqBwgBEgNCT1NyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 487,
+   "stops": 0,
+   "airline": "Alaska",
+   "from": "SEA",
+   "to": "BOS",
+   "leaves": "2027-06-11 06:00",
+   "arrives": "2027-06-11 14:25"
+  },
+  "best": {
+   "price": 487,
+   "stops": 0,
+   "airline": "Alaska",
+   "from": "SEA",
+   "to": "BOS",
+   "leaves": "2027-06-11 06:00",
+   "arrives": "2027-06-11 14:25"
+  }
+ },
+ "SEA|BOS|2027-06-11|2027-06-14": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA2LTExagcIARIDU0VBcgcIARIDQk9TGh4SCjIwMjctMDYtMTRqBwgBEgNCT1NyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 487,
+   "stops": 0,
+   "airline": "Alaska",
+   "from": "SEA",
+   "to": "BOS",
+   "leaves": "2027-06-11 06:00",
+   "arrives": "2027-06-11 14:25"
+  },
+  "best": {
+   "price": 487,
+   "stops": 0,
+   "airline": "Alaska",
+   "from": "SEA",
+   "to": "BOS",
+   "leaves": "2027-06-11 06:00",
+   "arrives": "2027-06-11 14:25"
+  }
+ },
+ "SEA|BUR,LAX|2027-06-17|2027-06-20": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA2LTE3agcIARIDU0VBcgcIARIDQlVScgcIARIDTEFYGicSCjIwMjctMDYtMjBqBwgBEgNCVVJqBwgBEgNMQVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-17 10:18",
+   "arrives": "2027-06-17 13:10"
+  },
+  "best": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-17 10:18",
+   "arrives": "2027-06-17 13:10"
+  }
+ },
+ "SEA|BUR,LAX|2027-06-17|2027-06-21": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA2LTE3agcIARIDU0VBcgcIARIDQlVScgcIARIDTEFYGicSCjIwMjctMDYtMjFqBwgBEgNCVVJqBwgBEgNMQVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-17 10:18",
+   "arrives": "2027-06-17 13:10"
+  },
+  "best": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-17 10:18",
+   "arrives": "2027-06-17 13:10"
+  }
+ },
+ "SEA|BUR,LAX|2027-06-18|2027-06-20": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA2LTE4agcIARIDU0VBcgcIARIDQlVScgcIARIDTEFYGicSCjIwMjctMDYtMjBqBwgBEgNCVVJqBwgBEgNMQVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "SEA|BUR,LAX|2027-06-18|2027-06-21": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA2LTE4agcIARIDU0VBcgcIARIDQlVScgcIARIDTEFYGicSCjIwMjctMDYtMjFqBwgBEgNCVVJqBwgBEgNMQVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 311,
+   "stops": 2,
+   "airline": "Southwest",
+   "from": "SEA",
+   "to": "BUR",
+   "leaves": "2027-06-18 05:00",
+   "arrives": "2027-06-18 13:55"
+  },
+  "best": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-18 10:18",
+   "arrives": "2027-06-18 13:10"
+  }
+ },
+ "YVR,YXX|YUL|2027-06-23|2027-06-27": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA2LTIzagcIARIDWVZSagcIARIDWVhYcgcIARIDWVVMGicSCjIwMjctMDYtMjdqBwgBEgNZVUxyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 331,
+   "stops": 0,
+   "airline": "Flair Airlines",
+   "from": "YVR",
+   "to": "YUL",
+   "leaves": "2027-06-23 23:15",
+   "arrives": "2027-06-24 07:15"
+  },
+  "best": {
+   "price": 331,
+   "stops": 0,
+   "airline": "Flair Airlines",
+   "from": "YVR",
+   "to": "YUL",
+   "leaves": "2027-06-23 23:15",
+   "arrives": "2027-06-24 07:15"
+  }
+ },
+ "YVR,YXX|YUL|2027-06-23|2027-06-28": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA2LTIzagcIARIDWVZSagcIARIDWVhYcgcIARIDWVVMGicSCjIwMjctMDYtMjhqBwgBEgNZVUxyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "YVR,YXX|YUL|2027-06-24|2027-06-27": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA2LTI0agcIARIDWVZSagcIARIDWVhYcgcIARIDWVVMGicSCjIwMjctMDYtMjdqBwgBEgNZVUxyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "YVR,YXX|YUL|2027-06-24|2027-06-28": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA2LTI0agcIARIDWVZSagcIARIDWVhYcgcIARIDWVVMGicSCjIwMjctMDYtMjhqBwgBEgNZVUxyBwgBEgNZVlJyBwgBEgNZWFhAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 426,
+   "stops": 0,
+   "airline": "Porter Airlines",
+   "from": "YVR",
+   "to": "YUL",
+   "leaves": "2027-06-24 07:00",
+   "arrives": "2027-06-24 14:59"
+  },
+  "best": {
+   "price": 426,
+   "stops": 0,
+   "airline": "Porter Airlines",
+   "from": "YVR",
+   "to": "YUL",
+   "leaves": "2027-06-24 07:00",
+   "arrives": "2027-06-24 14:59"
+  }
+ },
+ "SEA|SYD|2027-07-04|2027-07-11": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA3LTA0agcIARIDU0VBcgcIARIDU1lEGh4SCjIwMjctMDctMTFqBwgBEgNTWURyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 1410,
+   "stops": 1,
+   "airline": "Alaska + American",
+   "from": "SEA",
+   "to": "SYD",
+   "leaves": "2027-07-04 18:15",
+   "arrives": "2027-07-06 07:05"
+  },
+  "best": {
+   "price": 1410,
+   "stops": 1,
+   "airline": "Alaska + American",
+   "from": "SEA",
+   "to": "SYD",
+   "leaves": "2027-07-04 18:15",
+   "arrives": "2027-07-06 07:05"
+  }
+ },
+ "SEA|SYD|2027-07-04|2027-07-12": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA3LTA0agcIARIDU0VBcgcIARIDU1lEGh4SCjIwMjctMDctMTJqBwgBEgNTWURyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 1219,
+   "stops": 2,
+   "airline": "Alaska + Air New Zealand",
+   "from": "SEA",
+   "to": "SYD",
+   "leaves": "2027-07-04 18:06",
+   "arrives": "2027-07-06 08:35"
+  },
+  "best": {
+   "price": 1219,
+   "stops": 2,
+   "airline": "Alaska + Air New Zealand",
+   "from": "SEA",
+   "to": "SYD",
+   "leaves": "2027-07-04 18:06",
+   "arrives": "2027-07-06 08:35"
+  }
+ },
+ "SEA|SYD|2027-07-05|2027-07-11": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA3LTA1agcIARIDU0VBcgcIARIDU1lEGh4SCjIwMjctMDctMTFqBwgBEgNTWURyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "SEA|SYD|2027-07-05|2027-07-12": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA3LTA1agcIARIDU0VBcgcIARIDU1lEGh4SCjIwMjctMDctMTJqBwgBEgNTWURyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "SEA|IAH,HOU|2027-07-15|2027-07-18": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA3LTE1agcIARIDU0VBcgcIARIDSUFIcgcIARIDSE9VGicSCjIwMjctMDctMThqBwgBEgNJQUhqBwgBEgNIT1VyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": null,
+  "best": null
+ },
+ "SEA|IAH,HOU|2027-07-15|2027-07-19": {
+  "checked": "2026-12-17",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA3LTE1agcIARIDU0VBcgcIARIDSUFIcgcIARIDSE9VGicSCjIwMjctMDctMTlqBwgBEgNJQUhqBwgBEgNIT1VyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 481,
+   "stops": 1,
+   "airline": "JetBlue",
+   "from": "SEA",
+   "to": "IAH",
+   "leaves": "2027-07-15 22:19",
+   "arrives": "2027-07-16 11:06"
+  },
+  "best": {
+   "price": 481,
+   "stops": 1,
+   "airline": "JetBlue",
+   "from": "SEA",
+   "to": "IAH",
+   "leaves": "2027-07-15 22:19",
+   "arrives": "2027-07-16 11:06"
+  }
  }
 }
