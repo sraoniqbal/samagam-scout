@@ -1,0 +1,11 @@
+name: probe
+on: {push: {branches: [probe]}}
+permissions: {contents: read}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright && playwright install --with-deps chromium >/dev/null
+      - run: python probe.py
