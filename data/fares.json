@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T13:49:11+00:00",
- "site_checked": "2026-12-19",
+ "updated": "2026-12-20T14:00:22+00:00",
+ "site_checked": "2026-12-20",
  "note": null,
  "samagams": [
   {
@@ -21,16 +21,14 @@
    "city": "Dodra, Punjab",
    "first": "2026-12-20",
    "last": "2026-12-30",
-   "airports": [
-    "DEL"
-   ],
+   "airports": [],
    "car": false,
    "skip": false,
    "low": null,
    "best": null,
    "pairs": [
     0,
-    12
+    4
    ]
   },
   {
