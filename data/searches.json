@@ -1638,5 +1638,181 @@
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA3LTE2agcIARIDU0VBcgcIARIDSUFIcgcIARIDSE9VGicSCjIwMjctMDctMTlqBwgBEgNJQUhqBwgBEgNIT1VyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": null,
   "best": null
+ },
+ "SEA|BUR,LAX|2027-05-06|2027-05-09": {
+  "checked": "2026-12-21",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTA2agcIARIDU0VBcgcIARIDQlVScgcIARIDTEFYGicSCjIwMjctMDUtMDlqBwgBEgNCVVJqBwgBEgNMQVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 198,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-05-06 10:18",
+   "arrives": "2027-05-06 13:10"
+  },
+  "best": {
+   "price": 198,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-05-06 10:18",
+   "arrives": "2027-05-06 13:10"
+  }
+ },
+ "SEA|BUR,LAX|2027-05-06|2027-05-10": {
+  "checked": "2026-12-21",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTA2agcIARIDU0VBcgcIARIDQlVScgcIARIDTEFYGicSCjIwMjctMDUtMTBqBwgBEgNCVVJqBwgBEgNMQVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 178,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-05-06 10:18",
+   "arrives": "2027-05-06 13:10"
+  },
+  "best": {
+   "price": 178,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-05-06 10:18",
+   "arrives": "2027-05-06 13:10"
+  }
+ },
+ "SEA|BUR,LAX|2027-05-07|2027-05-09": {
+  "checked": "2026-12-21",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTA3agcIARIDU0VBcgcIARIDQlVScgcIARIDTEFYGicSCjIwMjctMDUtMDlqBwgBEgNCVVJqBwgBEgNMQVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 173,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-05-07 10:18",
+   "arrives": "2027-05-07 13:10"
+  },
+  "best": {
+   "price": 173,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-05-07 10:18",
+   "arrives": "2027-05-07 13:10"
+  }
+ },
+ "SEA|BUR,LAX|2027-05-07|2027-05-10": {
+  "checked": "2026-12-21",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTA3agcIARIDU0VBcgcIARIDQlVScgcIARIDTEFYGicSCjIwMjctMDUtMTBqBwgBEgNCVVJqBwgBEgNMQVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 153,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-05-07 10:18",
+   "arrives": "2027-05-07 13:10"
+  },
+  "best": {
+   "price": 153,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-05-07 10:18",
+   "arrives": "2027-05-07 13:10"
+  }
+ },
+ "SEA|LAX,SNA,ONT|2027-06-17|2027-06-20": {
+  "checked": "2026-12-21",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA2LTE3agcIARIDU0VBcgcIARIDTEFYcgcIARIDU05BcgcIARIDT05UGjASCjIwMjctMDYtMjBqBwgBEgNMQVhqBwgBEgNTTkFqBwgBEgNPTlRyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-17 10:18",
+   "arrives": "2027-06-17 13:10"
+  },
+  "best": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-17 10:18",
+   "arrives": "2027-06-17 13:10"
+  }
+ },
+ "SEA|LAX,SNA,ONT|2027-06-17|2027-06-21": {
+  "checked": "2026-12-21",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA2LTE3agcIARIDU0VBcgcIARIDTEFYcgcIARIDU05BcgcIARIDT05UGjASCjIwMjctMDYtMjFqBwgBEgNMQVhqBwgBEgNTTkFqBwgBEgNPTlRyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-17 10:18",
+   "arrives": "2027-06-17 13:10"
+  },
+  "best": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-17 10:18",
+   "arrives": "2027-06-17 13:10"
+  }
+ },
+ "SEA|LAX,SNA,ONT|2027-06-18|2027-06-20": {
+  "checked": "2026-12-21",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA2LTE4agcIARIDU0VBcgcIARIDTEFYcgcIARIDU05BcgcIARIDT05UGjASCjIwMjctMDYtMjBqBwgBEgNMQVhqBwgBEgNTTkFqBwgBEgNPTlRyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-18 10:18",
+   "arrives": "2027-06-18 13:10"
+  },
+  "best": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-18 10:18",
+   "arrives": "2027-06-18 13:10"
+  }
+ },
+ "SEA|LAX,SNA,ONT|2027-06-18|2027-06-21": {
+  "checked": "2026-12-21",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA2LTE4agcIARIDU0VBcgcIARIDTEFYcgcIARIDU05BcgcIARIDT05UGjASCjIwMjctMDYtMjFqBwgBEgNMQVhqBwgBEgNTTkFqBwgBEgNPTlRyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-18 10:18",
+   "arrives": "2027-06-18 13:10"
+  },
+  "best": {
+   "price": 326,
+   "stops": 0,
+   "airline": "Frontier",
+   "from": "SEA",
+   "to": "LAX",
+   "leaves": "2027-06-18 10:18",
+   "arrives": "2027-06-18 13:10"
+  }
  }
 }

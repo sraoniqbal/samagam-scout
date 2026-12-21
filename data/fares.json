@@ -1,22 +1,8 @@
 {
- "updated": "2026-12-20T14:00:22+00:00",
- "site_checked": "2026-12-20",
+ "updated": "2026-12-21T14:15:01+00:00",
+ "site_checked": "2026-12-21",
  "note": null,
  "samagams": [
-  {
-   "city": "Marysville, WA",
-   "first": "2026-12-19",
-   "last": "2026-12-20",
-   "airports": [],
-   "car": false,
-   "skip": false,
-   "low": null,
-   "best": null,
-   "pairs": [
-    0,
-    4
-   ]
-  },
   {
    "city": "Dodra, Punjab",
    "first": "2026-12-20",
@@ -452,18 +438,17 @@
    ]
   },
   {
-   "city": "Los Angeles, CA",
+   "city": "Ventura, CA",
    "first": "2027-05-07",
    "last": "2027-05-09",
    "airports": [
-    "LAX",
-    "SNA",
-    "ONT"
+    "BUR",
+    "LAX"
    ],
    "car": false,
    "skip": false,
    "low": {
-    "price": 173,
+    "price": 153,
     "stops": 0,
     "airline": "Frontier",
     "from": "SEA",
@@ -471,12 +456,12 @@
     "leaves": "2027-05-07 10:18",
     "arrives": "2027-05-07 13:10",
     "leave": "2027-05-07",
-    "back": "2027-05-09",
-    "checked": "2026-12-17",
-    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA1LTA3agcIARIDU0VBcgcIARIDTEFYcgcIARIDU05BcgcIARIDT05UGjASCjIwMjctMDUtMDlqBwgBEgNMQVhqBwgBEgNTTkFqBwgBEgNPTlRyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+    "back": "2027-05-10",
+    "checked": "2026-12-21",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTA3agcIARIDU0VBcgcIARIDQlVScgcIARIDTEFYGicSCjIwMjctMDUtMTBqBwgBEgNCVVJqBwgBEgNMQVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "best": {
-    "price": 173,
+    "price": 153,
     "stops": 0,
     "airline": "Frontier",
     "from": "SEA",
@@ -484,9 +469,9 @@
     "leaves": "2027-05-07 10:18",
     "arrives": "2027-05-07 13:10",
     "leave": "2027-05-07",
-    "back": "2027-05-09",
-    "checked": "2026-12-17",
-    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA1LTA3agcIARIDU0VBcgcIARIDTEFYcgcIARIDU05BcgcIARIDT05UGjASCjIwMjctMDUtMDlqBwgBEgNMQVhqBwgBEgNTTkFqBwgBEgNPTlRyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+    "back": "2027-05-10",
+    "checked": "2026-12-21",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTA3agcIARIDU0VBcgcIARIDQlVScgcIARIDTEFYGicSCjIwMjctMDUtMTBqBwgBEgNCVVJqBwgBEgNMQVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "pairs": [
     4,
@@ -655,27 +640,28 @@
    ]
   },
   {
-   "city": "Ventura, CA",
+   "city": "Los Angeles, CA",
    "first": "2027-06-18",
    "last": "2027-06-20",
    "airports": [
-    "BUR",
-    "LAX"
+    "LAX",
+    "SNA",
+    "ONT"
    ],
    "car": false,
    "skip": false,
    "low": {
-    "price": 311,
-    "stops": 2,
-    "airline": "Southwest",
+    "price": 326,
+    "stops": 0,
+    "airline": "Frontier",
     "from": "SEA",
-    "to": "BUR",
-    "leaves": "2027-06-18 05:00",
-    "arrives": "2027-06-18 13:55",
-    "leave": "2027-06-18",
-    "back": "2027-06-21",
-    "checked": "2026-12-17",
-    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA2LTE4agcIARIDU0VBcgcIARIDQlVScgcIARIDTEFYGicSCjIwMjctMDYtMjFqBwgBEgNCVVJqBwgBEgNMQVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+    "to": "LAX",
+    "leaves": "2027-06-17 10:18",
+    "arrives": "2027-06-17 13:10",
+    "leave": "2027-06-17",
+    "back": "2027-06-20",
+    "checked": "2026-12-21",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA2LTE3agcIARIDU0VBcgcIARIDTEFYcgcIARIDU05BcgcIARIDT05UGjASCjIwMjctMDYtMjBqBwgBEgNMQVhqBwgBEgNTTkFqBwgBEgNPTlRyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "best": {
     "price": 326,
@@ -687,8 +673,8 @@
     "arrives": "2027-06-17 13:10",
     "leave": "2027-06-17",
     "back": "2027-06-20",
-    "checked": "2026-12-17",
-    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA2LTE3agcIARIDU0VBcgcIARIDQlVScgcIARIDTEFYGicSCjIwMjctMDYtMjBqBwgBEgNCVVJqBwgBEgNMQVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+    "checked": "2026-12-21",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA2LTE3agcIARIDU0VBcgcIARIDTEFYcgcIARIDU05BcgcIARIDT05UGjASCjIwMjctMDYtMjBqBwgBEgNMQVhqBwgBEgNTTkFqBwgBEgNPTlRyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "pairs": [
     4,
