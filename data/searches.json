@@ -1,6 +1,6 @@
 {
  "SEA|MEX|2027-01-14|2027-01-18": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-22",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE0agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMThqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
    "price": 612,
@@ -22,7 +22,7 @@
   }
  },
  "SEA|MEX|2027-01-14|2027-01-19": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-22",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE0agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMTlqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
    "price": 612,
@@ -44,7 +44,7 @@
   }
  },
  "SEA|MEX|2027-01-15|2027-01-18": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-22",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMThqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
    "price": 612,
@@ -52,8 +52,8 @@
    "airline": "Delta + Aeromexico",
    "from": "SEA",
    "to": "MEX",
-   "leaves": "2027-01-15 14:30",
-   "arrives": "2027-01-15 23:50"
+   "leaves": "2027-01-15 09:44",
+   "arrives": "2027-01-15 19:00"
   },
   "best": {
    "price": 612,
@@ -61,12 +61,12 @@
    "airline": "Delta + Aeromexico",
    "from": "SEA",
    "to": "MEX",
-   "leaves": "2027-01-15 14:30",
-   "arrives": "2027-01-15 23:50"
+   "leaves": "2027-01-15 09:44",
+   "arrives": "2027-01-15 19:00"
   }
  },
  "SEA|MEX|2027-01-15|2027-01-19": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-22",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMTlqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
    "price": 612,
@@ -88,10 +88,10 @@
   }
  },
  "SEA|MEL|2027-01-19|2027-01-26": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-22",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE5agcIARIDU0VBcgcIARIDTUVMGh4SCjIwMjctMDEtMjZqBwgBEgNNRUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 1497,
+   "price": 1496,
    "stops": 1,
    "airline": "United",
    "from": "SEA",
@@ -100,7 +100,7 @@
    "arrives": "2027-01-21 09:30"
   },
   "best": {
-   "price": 1497,
+   "price": 1496,
    "stops": 1,
    "airline": "United",
    "from": "SEA",
@@ -110,10 +110,10 @@
   }
  },
  "SEA|MEL|2027-01-19|2027-01-27": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-22",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE5agcIARIDU0VBcgcIARIDTUVMGh4SCjIwMjctMDEtMjdqBwgBEgNNRUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 1524,
+   "price": 1496,
    "stops": 1,
    "airline": "United",
    "from": "SEA",
@@ -122,7 +122,7 @@
    "arrives": "2027-01-21 09:30"
   },
   "best": {
-   "price": 1524,
+   "price": 1496,
    "stops": 1,
    "airline": "United",
    "from": "SEA",

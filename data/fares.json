@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T14:15:01+00:00",
- "site_checked": "2026-12-21",
+ "updated": "2026-12-22T14:14:00+00:00",
+ "site_checked": "2026-12-22",
  "note": null,
  "samagams": [
   {
@@ -36,7 +36,7 @@
     "arrives": "2027-01-14 17:25",
     "leave": "2027-01-14",
     "back": "2027-01-18",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE0agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMThqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "best": {
@@ -49,7 +49,7 @@
     "arrives": "2027-01-14 17:25",
     "leave": "2027-01-14",
     "back": "2027-01-18",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE0agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMThqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "pairs": [
@@ -67,7 +67,7 @@
    "car": false,
    "skip": false,
    "low": {
-    "price": 1497,
+    "price": 1496,
     "stops": 1,
     "airline": "United",
     "from": "SEA",
@@ -76,11 +76,11 @@
     "arrives": "2027-01-21 09:30",
     "leave": "2027-01-19",
     "back": "2027-01-26",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE5agcIARIDU0VBcgcIARIDTUVMGh4SCjIwMjctMDEtMjZqBwgBEgNNRUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "best": {
-    "price": 1497,
+    "price": 1496,
     "stops": 1,
     "airline": "United",
     "from": "SEA",
@@ -89,7 +89,7 @@
     "arrives": "2027-01-21 09:30",
     "leave": "2027-01-19",
     "back": "2027-01-26",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE5agcIARIDU0VBcgcIARIDTUVMGh4SCjIwMjctMDEtMjZqBwgBEgNNRUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "pairs": [
