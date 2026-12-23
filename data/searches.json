@@ -132,47 +132,63 @@
   }
  },
  "SEA|MEL|2027-01-20|2027-01-26": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-23",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTIwagcIARIDU0VBcgcIARIDTUVMGh4SCjIwMjctMDEtMjZqBwgBEgNNRUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 1597,
+   "price": 1365,
    "stops": 1,
-   "airline": "Qatar Airways",
+   "airline": "Cathay Pacific",
    "from": "SEA",
    "to": "MEL",
-   "leaves": "2027-01-20 15:50",
-   "arrives": "2027-01-23 05:45"
+   "leaves": "2027-01-20 10:25",
+   "arrives": "2027-01-22 12:30"
   },
   "best": {
-   "price": 1597,
+   "price": 1365,
    "stops": 1,
-   "airline": "Qatar Airways",
+   "airline": "Cathay Pacific",
    "from": "SEA",
    "to": "MEL",
-   "leaves": "2027-01-20 15:50",
-   "arrives": "2027-01-23 05:45"
+   "leaves": "2027-01-20 10:25",
+   "arrives": "2027-01-22 12:30"
   }
  },
  "SEA|MEL|2027-01-20|2027-01-27": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-23",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTIwagcIARIDU0VBcgcIARIDTUVMGh4SCjIwMjctMDEtMjdqBwgBEgNNRUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
-  "low": null,
-  "best": null
- },
- "SEA|ABQ|2027-01-28|2027-01-31": {
-  "checked": "2026-12-17",
-  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTI4agcIARIDU0VBcgcIARIDQUJRGh4SCjIwMjctMDEtMzFqBwgBEgNBQlFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 254,
+   "price": 1365,
    "stops": 1,
-   "airline": "Delta",
+   "airline": "Cathay Pacific",
    "from": "SEA",
-   "to": "ABQ",
-   "leaves": "2027-01-28 05:35",
-   "arrives": "2027-01-28 11:52"
+   "to": "MEL",
+   "leaves": "2027-01-20 10:25",
+   "arrives": "2027-01-22 12:30"
   },
   "best": {
-   "price": 297,
+   "price": 1365,
+   "stops": 1,
+   "airline": "Cathay Pacific",
+   "from": "SEA",
+   "to": "MEL",
+   "leaves": "2027-01-20 10:25",
+   "arrives": "2027-01-22 12:30"
+  }
+ },
+ "SEA|ABQ|2027-01-28|2027-01-31": {
+  "checked": "2026-12-23",
+  "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTI4agcIARIDU0VBcgcIARIDQUJRGh4SCjIwMjctMDEtMzFqBwgBEgNBQlFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
+  "low": {
+   "price": 337,
+   "stops": 0,
+   "airline": "Alaska",
+   "from": "SEA",
+   "to": "ABQ",
+   "leaves": "2027-01-28 11:38",
+   "arrives": "2027-01-28 15:37"
+  },
+  "best": {
+   "price": 337,
    "stops": 0,
    "airline": "Alaska",
    "from": "SEA",
@@ -182,10 +198,10 @@
   }
  },
  "SEA|ABQ|2027-01-28|2027-02-01": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-23",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTI4agcIARIDU0VBcgcIARIDQUJRGh4SCjIwMjctMDItMDFqBwgBEgNBQlFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 231,
+   "price": 327,
    "stops": 1,
    "airline": "Southwest",
    "from": "SEA",
@@ -194,7 +210,7 @@
    "arrives": "2027-01-28 10:50"
   },
   "best": {
-   "price": 297,
+   "price": 337,
    "stops": 0,
    "airline": "Alaska",
    "from": "SEA",
@@ -204,10 +220,10 @@
   }
  },
  "SEA|ABQ|2027-01-29|2027-01-31": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-23",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDU0VBcgcIARIDQUJRGh4SCjIwMjctMDEtMzFqBwgBEgNBQlFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 257,
+   "price": 337,
    "stops": 0,
    "airline": "Alaska",
    "from": "SEA",
@@ -216,7 +232,7 @@
    "arrives": "2027-01-29 15:37"
   },
   "best": {
-   "price": 257,
+   "price": 337,
    "stops": 0,
    "airline": "Alaska",
    "from": "SEA",
@@ -226,19 +242,19 @@
   }
  },
  "SEA|ABQ|2027-01-29|2027-02-01": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-23",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDU0VBcgcIARIDQUJRGh4SCjIwMjctMDItMDFqBwgBEgNBQlFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 254,
-   "stops": 1,
-   "airline": "Southwest",
+   "price": 337,
+   "stops": 0,
+   "airline": "Alaska",
    "from": "SEA",
    "to": "ABQ",
-   "leaves": "2027-01-29 05:00",
-   "arrives": "2027-01-29 10:50"
+   "leaves": "2027-01-29 11:38",
+   "arrives": "2027-01-29 15:37"
   },
   "best": {
-   "price": 257,
+   "price": 337,
    "stops": 0,
    "airline": "Alaska",
    "from": "SEA",
