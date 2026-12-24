@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T14:11:34+00:00",
- "site_checked": "2026-12-23",
+ "updated": "2026-12-24T14:11:09+00:00",
+ "site_checked": "2026-12-24",
  "note": null,
  "samagams": [
   {
@@ -148,29 +148,29 @@
    "car": false,
    "skip": false,
    "low": {
-    "price": 228,
+    "price": 174,
     "stops": 1,
     "airline": "Frontier",
     "from": "SEA",
     "to": "DFW",
-    "leaves": "2027-02-12 12:54",
-    "arrives": "2027-02-12 20:36",
-    "leave": "2027-02-12",
-    "back": "2027-02-16",
-    "checked": "2026-12-17",
-    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTEyagcIARIDU0VBcgcIARIDREFMcgcIARIDREZXGicSCjIwMjctMDItMTZqBwgBEgNEQUxqBwgBEgNERldyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
-   },
-   "best": {
-    "price": 245,
-    "stops": 0,
-    "airline": "Delta",
-    "from": "SEA",
-    "to": "DFW",
-    "leaves": "2027-02-11 17:59",
-    "arrives": "2027-02-11 23:53",
+    "leaves": "2027-02-11 12:54",
+    "arrives": "2027-02-11 20:36",
     "leave": "2027-02-11",
     "back": "2027-02-16",
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTExagcIARIDU0VBcgcIARIDREFMcgcIARIDREZXGicSCjIwMjctMDItMTZqBwgBEgNEQUxqBwgBEgNERldyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+   },
+   "best": {
+    "price": 174,
+    "stops": 1,
+    "airline": "Frontier",
+    "from": "SEA",
+    "to": "DFW",
+    "leaves": "2027-02-11 12:54",
+    "arrives": "2027-02-11 20:36",
+    "leave": "2027-02-11",
+    "back": "2027-02-16",
+    "checked": "2026-12-24",
     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTExagcIARIDU0VBcgcIARIDREFMcgcIARIDREZXGicSCjIwMjctMDItMTZqBwgBEgNEQUxqBwgBEgNERldyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "pairs": [

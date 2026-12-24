@@ -264,54 +264,54 @@
   }
  },
  "SEA|DAL,DFW|2027-02-11|2027-02-15": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-24",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTExagcIARIDU0VBcgcIARIDREFMcgcIARIDREZXGicSCjIwMjctMDItMTVqBwgBEgNEQUxqBwgBEgNERldyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 274,
-   "stops": 0,
-   "airline": "Delta",
+   "price": 175,
+   "stops": 1,
+   "airline": "Frontier",
    "from": "SEA",
    "to": "DFW",
-   "leaves": "2027-02-11 17:59",
-   "arrives": "2027-02-11 23:53"
+   "leaves": "2027-02-11 12:54",
+   "arrives": "2027-02-11 20:36"
   },
   "best": {
-   "price": 274,
-   "stops": 0,
-   "airline": "Delta",
+   "price": 175,
+   "stops": 1,
+   "airline": "Frontier",
    "from": "SEA",
    "to": "DFW",
-   "leaves": "2027-02-11 17:59",
-   "arrives": "2027-02-11 23:53"
+   "leaves": "2027-02-11 12:54",
+   "arrives": "2027-02-11 20:36"
   }
  },
  "SEA|DAL,DFW|2027-02-11|2027-02-16": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-24",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTExagcIARIDU0VBcgcIARIDREFMcgcIARIDREZXGicSCjIwMjctMDItMTZqBwgBEgNEQUxqBwgBEgNERldyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 245,
-   "stops": 0,
-   "airline": "Delta",
+   "price": 174,
+   "stops": 1,
+   "airline": "Frontier",
    "from": "SEA",
    "to": "DFW",
-   "leaves": "2027-02-11 17:59",
-   "arrives": "2027-02-11 23:53"
+   "leaves": "2027-02-11 12:54",
+   "arrives": "2027-02-11 20:36"
   },
   "best": {
-   "price": 245,
-   "stops": 0,
-   "airline": "Delta",
+   "price": 174,
+   "stops": 1,
+   "airline": "Frontier",
    "from": "SEA",
    "to": "DFW",
-   "leaves": "2027-02-11 17:59",
-   "arrives": "2027-02-11 23:53"
+   "leaves": "2027-02-11 12:54",
+   "arrives": "2027-02-11 20:36"
   }
  },
  "SEA|DAL,DFW|2027-02-12|2027-02-15": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-24",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTEyagcIARIDU0VBcgcIARIDREFMcgcIARIDREZXGicSCjIwMjctMDItMTVqBwgBEgNEQUxqBwgBEgNERldyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 262,
+   "price": 199,
    "stops": 1,
    "airline": "Frontier",
    "from": "SEA",
@@ -320,7 +320,7 @@
    "arrives": "2027-02-12 20:36"
   },
   "best": {
-   "price": 262,
+   "price": 199,
    "stops": 1,
    "airline": "Frontier",
    "from": "SEA",
@@ -330,10 +330,10 @@
   }
  },
  "SEA|DAL,DFW|2027-02-12|2027-02-16": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-24",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTEyagcIARIDU0VBcgcIARIDREFMcgcIARIDREZXGicSCjIwMjctMDItMTZqBwgBEgNEQUxqBwgBEgNERldyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 228,
+   "price": 198,
    "stops": 1,
    "airline": "Frontier",
    "from": "SEA",
@@ -342,7 +342,7 @@
    "arrives": "2027-02-12 20:36"
   },
   "best": {
-   "price": 228,
+   "price": 198,
    "stops": 1,
    "airline": "Frontier",
    "from": "SEA",
