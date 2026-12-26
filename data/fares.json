@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T13:59:45+00:00",
- "site_checked": "2026-12-25",
+ "updated": "2026-12-26T13:52:51+00:00",
+ "site_checked": "2026-12-26",
  "note": null,
  "samagams": [
   {
@@ -27,30 +27,30 @@
    "car": false,
    "skip": false,
    "low": {
-    "price": 612,
+    "price": 636,
     "stops": 1,
-    "airline": "Delta + Aeromexico",
+    "airline": "Volaris",
     "from": "SEA",
     "to": "MEX",
-    "leaves": "2027-01-14 07:10",
-    "arrives": "2027-01-14 17:25",
-    "leave": "2027-01-14",
+    "leaves": "2027-01-15 11:32",
+    "arrives": "2027-01-15 23:30",
+    "leave": "2027-01-15",
     "back": "2027-01-18",
-    "checked": "2026-12-22",
-    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE0agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMThqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+    "checked": "2026-12-26",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMThqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "best": {
-    "price": 612,
+    "price": 636,
     "stops": 1,
-    "airline": "Delta + Aeromexico",
+    "airline": "Volaris",
     "from": "SEA",
     "to": "MEX",
-    "leaves": "2027-01-14 07:10",
-    "arrives": "2027-01-14 17:25",
-    "leave": "2027-01-14",
+    "leaves": "2027-01-15 11:32",
+    "arrives": "2027-01-15 23:30",
+    "leave": "2027-01-15",
     "back": "2027-01-18",
-    "checked": "2026-12-22",
-    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE0agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMThqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+    "checked": "2026-12-26",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMThqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "pairs": [
     4,
