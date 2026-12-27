@@ -132,51 +132,51 @@
   }
  },
  "SEA|MEL|2027-01-20|2027-01-26": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTIwagcIARIDU0VBcgcIARIDTUVMGh4SCjIwMjctMDEtMjZqBwgBEgNNRUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 1365,
-   "stops": 1,
-   "airline": "Cathay Pacific",
+   "price": 1403,
+   "stops": 2,
+   "airline": "Alaska + Qantas",
    "from": "SEA",
    "to": "MEL",
-   "leaves": "2027-01-20 10:25",
-   "arrives": "2027-01-22 12:30"
+   "leaves": "2027-01-20 15:51",
+   "arrives": "2027-01-22 11:10"
   },
   "best": {
-   "price": 1365,
-   "stops": 1,
-   "airline": "Cathay Pacific",
+   "price": 1403,
+   "stops": 2,
+   "airline": "Alaska + Qantas",
    "from": "SEA",
    "to": "MEL",
-   "leaves": "2027-01-20 10:25",
-   "arrives": "2027-01-22 12:30"
+   "leaves": "2027-01-20 15:51",
+   "arrives": "2027-01-22 11:10"
   }
  },
  "SEA|MEL|2027-01-20|2027-01-27": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTIwagcIARIDU0VBcgcIARIDTUVMGh4SCjIwMjctMDEtMjdqBwgBEgNNRUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 1365,
-   "stops": 1,
-   "airline": "Cathay Pacific",
+   "price": 1403,
+   "stops": 2,
+   "airline": "Alaska + Qantas",
    "from": "SEA",
    "to": "MEL",
-   "leaves": "2027-01-20 10:25",
-   "arrives": "2027-01-22 12:30"
+   "leaves": "2027-01-20 15:51",
+   "arrives": "2027-01-22 11:10"
   },
   "best": {
-   "price": 1365,
-   "stops": 1,
-   "airline": "Cathay Pacific",
+   "price": 1403,
+   "stops": 2,
+   "airline": "Alaska + Qantas",
    "from": "SEA",
    "to": "MEL",
-   "leaves": "2027-01-20 10:25",
-   "arrives": "2027-01-22 12:30"
+   "leaves": "2027-01-20 15:51",
+   "arrives": "2027-01-22 11:10"
   }
  },
  "SEA|ABQ|2027-01-28|2027-01-31": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTI4agcIARIDU0VBcgcIARIDQUJRGh4SCjIwMjctMDEtMzFqBwgBEgNBQlFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
    "price": 337,
@@ -198,7 +198,7 @@
   }
  },
  "SEA|ABQ|2027-01-28|2027-02-01": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTI4agcIARIDU0VBcgcIARIDQUJRGh4SCjIwMjctMDItMDFqBwgBEgNBQlFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
    "price": 327,
@@ -220,7 +220,7 @@
   }
  },
  "SEA|ABQ|2027-01-29|2027-01-31": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDU0VBcgcIARIDQUJRGh4SCjIwMjctMDEtMzFqBwgBEgNBQlFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
    "price": 337,
@@ -242,7 +242,7 @@
   }
  },
  "SEA|ABQ|2027-01-29|2027-02-01": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDU0VBcgcIARIDQUJRGh4SCjIwMjctMDItMDFqBwgBEgNBQlFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
    "price": 337,
