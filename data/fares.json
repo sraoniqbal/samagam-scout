@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T13:54:05+00:00",
- "site_checked": "2026-12-27",
+ "updated": "2026-12-28T14:20:35+00:00",
+ "site_checked": "2026-12-28",
  "note": null,
  "samagams": [
   {
@@ -189,29 +189,29 @@
    "car": false,
    "skip": false,
    "low": {
-    "price": 263,
+    "price": 313,
     "stops": 1,
-    "airline": "American",
+    "airline": "Frontier",
     "from": "SEA",
-    "to": "FLL",
-    "leaves": "2027-02-25 05:00",
-    "arrives": "2027-02-25 16:30",
+    "to": "MIA",
+    "leaves": "2027-02-25 12:54",
+    "arrives": "2027-02-26 05:17",
     "leave": "2027-02-25",
     "back": "2027-03-01",
-    "checked": "2026-12-17",
+    "checked": "2026-12-28",
     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTI1agcIARIDU0VBcgcIARIDRkxMcgcIARIDTUlBGicSCjIwMjctMDMtMDFqBwgBEgNGTExqBwgBEgNNSUFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "best": {
-    "price": 263,
-    "stops": 1,
-    "airline": "American",
+    "price": 327,
+    "stops": 0,
+    "airline": "Alaska",
     "from": "SEA",
-    "to": "FLL",
-    "leaves": "2027-02-25 05:00",
-    "arrives": "2027-02-25 16:30",
+    "to": "MIA",
+    "leaves": "2027-02-25 08:20",
+    "arrives": "2027-02-25 17:10",
     "leave": "2027-02-25",
     "back": "2027-03-01",
-    "checked": "2026-12-17",
+    "checked": "2026-12-28",
     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTI1agcIARIDU0VBcgcIARIDRkxMcgcIARIDTUlBGicSCjIwMjctMDMtMDFqBwgBEgNGTExqBwgBEgNNSUFyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "pairs": [
@@ -229,7 +229,7 @@
    "car": false,
    "skip": false,
    "low": {
-    "price": 271,
+    "price": 168,
     "stops": 0,
     "airline": "Southwest",
     "from": "SEA",
@@ -238,11 +238,11 @@
     "arrives": "2027-03-11 07:05",
     "leave": "2027-03-11",
     "back": "2027-03-15",
-    "checked": "2026-12-17",
+    "checked": "2026-12-28",
     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTExagcIARIDU0VBcgcIARIDU01GGh4SCjIwMjctMDMtMTVqBwgBEgNTTUZyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "best": {
-    "price": 271,
+    "price": 168,
     "stops": 0,
     "airline": "Southwest",
     "from": "SEA",
@@ -251,7 +251,7 @@
     "arrives": "2027-03-11 07:05",
     "leave": "2027-03-11",
     "back": "2027-03-15",
-    "checked": "2026-12-17",
+    "checked": "2026-12-28",
     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTExagcIARIDU0VBcgcIARIDU01GGh4SCjIwMjctMDMtMTVqBwgBEgNTTUZyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "pairs": [
