@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T14:20:35+00:00",
- "site_checked": "2026-12-28",
+ "updated": "2026-12-29T14:10:51+00:00",
+ "site_checked": "2026-12-29",
  "note": null,
  "samagams": [
   {
@@ -148,7 +148,7 @@
    "car": false,
    "skip": false,
    "low": {
-    "price": 174,
+    "price": 171,
     "stops": 1,
     "airline": "Frontier",
     "from": "SEA",
@@ -157,11 +157,11 @@
     "arrives": "2027-02-11 20:36",
     "leave": "2027-02-11",
     "back": "2027-02-16",
-    "checked": "2026-12-24",
+    "checked": "2026-12-29",
     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTExagcIARIDU0VBcgcIARIDREFMcgcIARIDREZXGicSCjIwMjctMDItMTZqBwgBEgNEQUxqBwgBEgNERldyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "best": {
-    "price": 174,
+    "price": 171,
     "stops": 1,
     "airline": "Frontier",
     "from": "SEA",
@@ -170,7 +170,7 @@
     "arrives": "2027-02-11 20:36",
     "leave": "2027-02-11",
     "back": "2027-02-16",
-    "checked": "2026-12-24",
+    "checked": "2026-12-29",
     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAyLTExagcIARIDU0VBcgcIARIDREFMcgcIARIDREZXGicSCjIwMjctMDItMTZqBwgBEgNEQUxqBwgBEgNERldyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "pairs": [
