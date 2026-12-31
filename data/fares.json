@@ -1,22 +1,8 @@
 {
- "updated": "2026-12-30T14:17:25+00:00",
- "site_checked": "2026-12-30",
+ "updated": "2026-12-31T14:08:38+00:00",
+ "site_checked": "2026-12-31",
  "note": null,
  "samagams": [
-  {
-   "city": "Dodra, Punjab",
-   "first": "2026-12-20",
-   "last": "2026-12-30",
-   "airports": [],
-   "car": false,
-   "skip": false,
-   "low": null,
-   "best": null,
-   "pairs": [
-    0,
-    4
-   ]
-  },
   {
    "city": "Mexico City, MX",
    "first": "2027-01-15",

@@ -660,29 +660,29 @@
   }
  },
  "SEA|DEL|2027-03-25|2027-04-05": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-31",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTI1agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDQtMDVqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 1008,
-   "stops": 2,
-   "airline": "Delta + Air France",
+   "price": 1009,
+   "stops": 1,
+   "airline": "Turkish Airlines",
    "from": "SEA",
    "to": "DEL",
-   "leaves": "2027-03-25 14:30",
-   "arrives": "2027-03-27 03:10"
+   "leaves": "2027-03-25 20:05",
+   "arrives": "2027-03-27 05:15"
   },
   "best": {
-   "price": 1008,
-   "stops": 2,
-   "airline": "Delta + Air France",
+   "price": 1009,
+   "stops": 1,
+   "airline": "Turkish Airlines",
    "from": "SEA",
    "to": "DEL",
-   "leaves": "2027-03-25 14:30",
-   "arrives": "2027-03-27 03:10"
+   "leaves": "2027-03-25 20:05",
+   "arrives": "2027-03-27 05:15"
   }
  },
  "SEA|DEL|2027-03-25|2027-04-06": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-31",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTI1agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDQtMDZqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
    "price": 979,
@@ -704,7 +704,7 @@
   }
  },
  "SEA|DEL|2027-03-26|2027-04-03": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-31",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTI2agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDQtMDNqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
    "price": 1055,
@@ -726,7 +726,7 @@
   }
  },
  "SEA|DEL|2027-03-26|2027-04-04": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-31",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTI2agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDQtMDRqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
    "price": 1017,
@@ -748,29 +748,29 @@
   }
  },
  "SEA|DEL|2027-03-26|2027-04-05": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-31",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTI2agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDQtMDVqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
-   "price": 1124,
-   "stops": 2,
-   "airline": "WestJet + Etihad",
+   "price": 1252,
+   "stops": 1,
+   "airline": "EVA Air",
    "from": "SEA",
    "to": "DEL",
-   "leaves": "2027-03-26 15:30",
-   "arrives": "2027-03-28 19:20"
+   "leaves": "2027-03-26 01:10",
+   "arrives": "2027-03-27 15:35"
   },
   "best": {
-   "price": 1124,
-   "stops": 2,
-   "airline": "WestJet + Etihad",
+   "price": 1252,
+   "stops": 1,
+   "airline": "EVA Air",
    "from": "SEA",
    "to": "DEL",
-   "leaves": "2027-03-26 15:30",
-   "arrives": "2027-03-28 19:20"
+   "leaves": "2027-03-26 01:10",
+   "arrives": "2027-03-27 15:35"
   }
  },
  "SEA|DEL|2027-03-26|2027-04-06": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-31",
   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTI2agcIARIDU0VBcgcIARIDREVMGh4SCjIwMjctMDQtMDZqBwgBEgNERUxyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg",
   "low": {
    "price": 1017,
