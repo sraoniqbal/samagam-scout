@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T14:08:38+00:00",
- "site_checked": "2026-12-31",
+ "updated": "2027-01-01T14:05:16+00:00",
+ "site_checked": "2027-01-01",
  "note": null,
  "samagams": [
   {
@@ -13,7 +13,7 @@
    "car": false,
    "skip": false,
    "low": {
-    "price": 636,
+    "price": 550,
     "stops": 1,
     "airline": "Volaris",
     "from": "SEA",
@@ -21,12 +21,12 @@
     "leaves": "2027-01-15 11:32",
     "arrives": "2027-01-15 23:30",
     "leave": "2027-01-15",
-    "back": "2027-01-18",
-    "checked": "2026-12-26",
-    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMThqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+    "back": "2027-01-19",
+    "checked": "2027-01-01",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMTlqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "best": {
-    "price": 636,
+    "price": 550,
     "stops": 1,
     "airline": "Volaris",
     "from": "SEA",
@@ -34,9 +34,9 @@
     "leaves": "2027-01-15 11:32",
     "arrives": "2027-01-15 23:30",
     "leave": "2027-01-15",
-    "back": "2027-01-18",
-    "checked": "2026-12-26",
-    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMThqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
+    "back": "2027-01-19",
+    "checked": "2027-01-01",
+    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDU0VBcgcIARIDTUVYGh4SCjIwMjctMDEtMTlqBwgBEgNNRVhyBwgBEgNTRUFAAUgBcAGYAQE&tfu=EgIIAg"
    },
    "pairs": [
     4,
